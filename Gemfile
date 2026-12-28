@@ -13,5 +13,5 @@ group :development, :test do
   gem 'rubocop', '~> 1.93'
   gem 'rubocop-rspec', '~> 3.11', require: false
   gem 'simplecov', '~> 1.1'
-  gem 'sqlite3', '~> 2.10'
+  gem 'sqlite3', '~> 2.11'
 end
